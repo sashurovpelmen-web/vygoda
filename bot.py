@@ -6,7 +6,7 @@ from bs4 import BeautifulSoup
 # Вставь ссылки поиска с Авито (настрой фильтры на avito.ru и скопируй ссылку).
 # Лучше отдельная ссылка на каждую модель/серию: так цена сравнивается честно.
 SEARCH_URLS = [
-    "https://www.avito.ru/rossiya/telefony/mobilnye_telefony/apple-ASgBAgICAkS0wA3OqzmwwQ2I_Dc?s=104",
+    "https://www.avito.ru/moskva_i_mo/telefony/mobilnye_telefony/apple-ASgBAgICAkS0wA3OqzmwwQ2I_Dc?context=H4sIAAAAAAAA_yyRzW7aQBSFXwXNglUV_IdrD0JVFkmAlritaChsrMEeg_mxicdQnCgSkG4qoi76AH2BbtJKqEhpqJQnuPeNonGY1Z0zM-ccfcOoSa8FLVPi-XwxJRVBLYsS-IEb-I1LuIdH3BTwK-zgAe9wjUvcvCrgCvawxzX8gS2ucSUnvMXv-A12sC3AX7iH_7iEPa7wtvD0K3w_iCP-9HAk_V_LrHEYjQSpMKrS65AqFUY12cOgJOWLVF5TTUrgJ67hH2zhEXa4xjup65TMkrGcNN2kJJkdsXmYxrRUUkthyieiJDhLvMGbyxlPsupLdNFjKe_HSVb3q5ZR9OJIxlRrhqgfH5b75dQ5fldzO604c6L0yhmeaE7YGPb0RtZtnyusbc9a7QuFndmj-jA_V52wcdVtn2YdbRB4k4sR-9wYd_QPoaM3zWaradYn53MvktrHuTdS592zT6GjjcxmK7XfNmsnTDFkdHEceywN46juV01NLRtKcZpwwaM0V1vZlFcFT6akcnMjqE1JkMQTd8r6_MAzCMcpT0SOTaNExLPE424OQGomJS8Y5KZMycIV_ZyxoVASaHbPZD0r6HGDM64GvqJqthYYpqKrvs19bimcWV5urhweu7LB4TfEpSz2HAAA__-3mBPKSQIAAA&f=ASgBAgECAkS0wA3OqzmwwQ2I_DcBRcaaDBV7ImZyb20iOjAsInRvIjoxNTAwMH0&moreExpensive=0&presentationType=serp&radius=0&s=104&user=1",
 ]
 
 CHEAP_RATIO = 0.85    # дешевле средней на 15%+ -> выгодно
